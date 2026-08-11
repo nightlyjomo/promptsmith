@@ -1,0 +1,25 @@
+{
+  "name": "promptsmith",
+  "version": "1.0.0",
+  "description": "A prompt engineering toolkit for testing and comparing LLM outputs",
+  "main": "src/promptsmith.js",
+  "bin": {
+    "promptsmith": "src/promptsmith.js"
+  },
+  "scripts": {
+    "start": "node src/promptsmith.js",
+    "test": "node test/test.js",
+    "tracker": "node src/achievement-tracker.js",
+    "roadmap": "node src/achievement-tracker.js roadmap"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "developer-tools",
+    "promptsmith"
+  ]
+}
